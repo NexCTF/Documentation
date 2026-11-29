@@ -2747,7 +2747,7 @@
         "properties": {
           "username": {
             "type": "string",
-            "maxLength": 128,
+            "maxLength": 254,
             "title": "Username"
           },
           "password": {
@@ -3361,8 +3361,7 @@
         "properties": {
           "name": {
             "type": "string",
-            "maxLength": 64,
-            "minLength": 1,
+            "maxLength": 1024,
             "title": "Name"
           },
           "country": {
